@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="flex">
+        <div class="modal">
+          <div class="modal_info">
+            <button class="GameOver">Game Over</button>
+            <button class="result">
+              Your result : <span class="yourResult">0</span>
+            </button>
+            <a href="#">
+              <button class="again">TRY AGAIN</button>
+            </a>
+          </div>
+        </div>
+        <h1>Laylo</h1>
+        <div class="custom-select-wrapper">
+          <div class="custom-select" id="levelSelect">
+            <div class="select-trigger">
+              <span id="selectedOption">Easy</span>
+              <div class="arrow"></div>
+            </div>
+            <div class="custom-options">
+              <span class="custom-option selected" data-value="easy">Easy</span>
+              <span class="custom-option" data-value="medium">Medium</span>
+              <span class="custom-option" data-value="hard">Hard</span>
+            </div>
+          </div>
+        </div>
+        <div class="scores">
+          <h3>Score: <span class="score">0</span></h3>
+          <h3>HightScore: <span class="recorde">0</span></h3>
+        </div>
+      </div>
+      <div class="column">
+        <h2 class="word">Laylo</h2>
+        <input class="input" type="text" />
+        <h4>time: <span class="time">0</span></h4>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

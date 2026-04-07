@@ -1,0 +1,40 @@
+header {
+    width: 100%;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 20px 45px;
+}
+
+ul {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    text-align: center;
+}
+
+ul button {
+    padding: 15px 25px;
+    border-radius: 15px;
+    border: none;
+    color: white;
+    background-color: #A259FF;
+}
+
+ul a {
+    color: white;
+}
+
+.bt {
+    padding: 20px 0px;
+}
+
+.hero {
+    display: flex;
+    padding: 30px 45px;
+    gap: 20px;
+}
